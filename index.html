@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RingRing｜愛用好物導航</title>
+<meta name="description" content="RingRing 愛用好物導航｜把喜歡的生活慢慢選進來。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav wrap">
+    <a class="brand" href="#">
+      <span class="brand-mark">R</span>
+      <span><strong>RingRing</strong><small>SELECTED GOODS</small></span>
+    </a>
+    <nav>
+      <a href="#picks">私心推薦</a>
+      <a href="#categories">分類</a>
+      <a href="#goods">全部好物</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap">
+  <div class="hero-copy">
+    <p class="eyebrow">RINGRING'S SELECTED GOODS</p>
+    <h1>把喜歡的生活<br><em>慢慢選進來</em></h1>
+    <p class="intro">RingRing 覺得值得分享的生活好物。<br>不一定最貴，只留下真正喜歡、真正有用的東西。</p>
+    <a class="hero-btn" href="#goods">開始逛好物 ↓</a>
+  </div>
+  <div class="hero-art">
+    <div class="note">RingRing<br>今天也在<br><b>挑好物 ♡</b></div>
+    <div class="ring">◡</div>
+    <div class="spark s1">✦</div><div class="spark s2">·</div>
+  </div>
+</section>
+
+<section id="picks" class="section wrap">
+  <div class="section-head">
+    <div><p class="eyebrow">RINGRING'S PICKS</p><h2>♡ RingRing 私心推薦</h2></div>
+    <p>那些用了之後，還會想推薦給朋友的東西。</p>
+  </div>
+  <div id="featuredGrid" class="product-grid"></div>
+</section>
+
+<section id="categories" class="section soft">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow">EXPLORE</p><h2>好物分類</h2></div>
+      <p>從你現在需要的生活開始逛。</p>
+    </div>
+    <div id="categoryGrid" class="category-grid"></div>
+  </div>
+</section>
+
+<section id="goods" class="section wrap">
+  <div class="section-head">
+    <div><p class="eyebrow">RINGRING GOOD THINGS</p><h2>愛用好物導航</h2></div>
+    <p id="resultCount"></p>
+  </div>
+
+  <div class="filters">
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="搜尋好物，例如：旅行、杯子、毛孩"></label>
+    <div id="categoryFilters" class="chips"></div>
+  </div>
+
+  <div id="productGrid" class="product-grid"></div>
+  <div id="empty" class="empty hidden">找不到符合條件的好物，換個關鍵字試試看 ♡</div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div><strong>RingRing｜愛用好物導航</strong><p>把喜歡的生活慢慢選進來。</p></div>
+    <span>© <span id="footerYear"></span> RingRing</span>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
